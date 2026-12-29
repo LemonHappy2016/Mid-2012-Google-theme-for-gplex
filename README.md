@@ -9,4 +9,4 @@ also requires the usage of late-2011 to early-2012 theme within gplex.
 
 Optional: Google Gbar by callyham [here](https://github.com/CallyHam/Google-Gbar/raw/main/google-gbar.user.js) for mid-2012 gbar.
 # Disclaimer
-This theme may contain some slight inaccuracies here and there, if you want to contribute further towards this project, it'll be heavily appreciated. You can also send a issue if you wish as well.
+This theme may contain some slight inaccuracies here and there, if you want to contribute further towards this project, it'll be heavily appreciated. You can also send a issue report if you wish as well.

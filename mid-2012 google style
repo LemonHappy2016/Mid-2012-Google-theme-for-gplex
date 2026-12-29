@@ -30,6 +30,7 @@ color: rgb(0, 0, 0);
   outline: none;
 border-bottom: #fff;
 }
+
 html:not([layout="2016C"]):not([layout="2017"]):not([layout^="2018"]):not([layout="2019"])[location="home"][search-focus="soft"] #ugf-searchbar {
 border-top-color: #999 !important;
 }
@@ -210,15 +211,21 @@ content: "Documents";
 }
 div#ugf div#gbar a.gbar-item.active span {
 content: "Search";
-color: #fff;
+
+}
+#ugf-search-predictions-container {
+margin-left: 38px;
+}
+[location="home"][layout="2012"] #ugf-search-predictions-container {
+width: 503px;
 }
 @-moz-document regexp("https://www.google.com/") {
 
 [theme="2011"] a.gbar-item:nth-child(2)::after {
   color: #fff !important;
   font-weight: bold;
-  box-shadow: inset 0px 2px 0 #dd4b39;
-padding-top: 8px;
+  box-shadow: inset 0px 1px 0 #dd4b39;
+padding-top: 7px;
 }
 }
 @-moz-document domain("https://www.google.com/"),
@@ -284,7 +291,7 @@ align-items: center;
 }
 
     div#gbar {
-  background-color: #fff;
+  background-color: #fff;;
   border-bottom: 1px solid #c9d7f1;
 }
 /*individual text color change*/
@@ -305,19 +312,29 @@ color: #00c;
 color: #00c;
   text-decoration: none !important;
 }
-
+[theme="2011"] .gbar-item.active {
+color: #00c;
+}
     .gbar-item {
 color: #c9d7f1;
 }
     .gp-gbar-link.active {
 color: #00c !important; 
 }
+
 [theme="2011"]#gbar * {
 color: #00c;
 }
     #gp-gbar-more .arrow {
         border-top-color: #00c !important;
     }
+[theme="2011"] .gbar-item.active {
+  color: #000 !important;
+  font-weight: bold;
+  box-shadow: inset 0 2px 0 #00c;
+padding-top: 1px;
+text-decoration: none !important;
+}
 /*settings*/
 /*just wasted a few days on this bs wtf*/
 
@@ -331,12 +348,14 @@ visibility: visible !important;
     div.gbar-item-dropdown:nth-child(9) > a:nth-child(1)::before {
 content: "More »";
 }
-
+    #gbar {
+color: #00c !important;
+}
     div.gbar-item-dropdown:nth-child(9) > a:nth-child(1)::after {
 color: #00c !important;
 text-decoration: underline;
 }
-    [theme="2011"] a.gbar-item:nth-child(2)::after {
+    [theme="2011"] a.gbar-item.active::after {
 color: #000;
 }
 /*settings icon*/
@@ -448,18 +467,12 @@ height: 30% !important;
     #ugf-search-results-header > span:nth-child(1) {
         margin-bottom: 5px;
 }
-    a.gbar-item:nth-child(2) {
-visibility: hidden;
-}
-    a.gbar-item:nth-child(2)::after {
-content: "Search"  
-}
 
 
 [theme="2011"] .gbar-item.active::after{
   font-weight: bold;
     }
-    a.gbar-item:nth-child(2)::after {
+    a.gbar-item.active::after {
 visibility: visible;
 color: #2d2d2d;
 margin-left: -36px;
@@ -824,3 +837,4 @@ content: "Give us Feedback";
 visibility: visible;
 }
 }
+

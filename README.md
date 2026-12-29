@@ -1,5 +1,7 @@
-# Mid-2012-Google-theme-for-gplex
+# Mid-2012 google theme for gplex
+<img width="275" height="95" alt="logo1w" src="https://github.com/user-attachments/assets/54711f8c-aefc-4646-8252-e2f5e4a50ee8" />
+
 This userstyle transforms your gplex late-2011 to early-2012 theme to mid 2012 google theme.
 
-#Prequsties
+# Prerequisites
 Requires Gplex in order for this theme to function: (https://greasyfork.org/en/scripts/492193-gplex-old-google-frontend)

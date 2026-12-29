@@ -4,4 +4,7 @@
 This userstyle transforms your gplex late-2011 to early-2012 theme to mid 2012 google theme.
 
 # Prerequisites
-Requires Gplex in order for this theme to function: (https://greasyfork.org/en/scripts/492193-gplex-old-google-frontend)
+Requires Gplex by lightbeam24 in order for this theme to function: ![here](https://greasyfork.org/en/scripts/492193-gplex-old-google-frontend)
+also requires the usage of late-2011 to early-2012 theme within gplex.
+
+Optional: Google Gbar by callyham ![here]([https://github.com/CallyHam/Google-Gbar/raw/main/google-gbar.user.js) for mid-2012 gbar.

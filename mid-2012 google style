@@ -453,7 +453,11 @@ top: -23px;
         margin-left: 30px;
         margin-bottom: -55px;
     }
-
+/*fix ugf predictions bar*/
+    #ugf-search-predictions {
+margin-left: -39px;
+width: 501px;
+}
     #ugf-search-outer {
 height: 40px !important;
 width: 675px !important;
